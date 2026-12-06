@@ -4,9 +4,9 @@ date-released: "2026-12-06"
 title: "2026-12-03 NSA Post-Quantum Advisory - Interpreted"
 version: "0.0.1"
 license: "CC-BY-ND-4.0"
-repository: "https://github.com/ChewKeanHo/research-2026-12-04-nsa-advisory"
-repository-code: "https://github.com/ChewKeanHo/research-2026-12-04-nsa-advisory"
-repository-artifact: "https://github.com/ChewKeanHo/research-2026-12-04-nsa-advisory"
+repository: "https://github.com/ChewKeanHo/research-2026-12-03-nsa-advisory"
+repository-code: "https://github.com/ChewKeanHo/research-2026-12-03-nsa-advisory"
+repository-artifact: "https://github.com/ChewKeanHo/research-2026-12-03-nsa-advisory"
 url: "https://doi.org/10.5281/zenodo.24889722"
 contact:
   - affiliation: "(Holloway) Chew, Kean Ho"
@@ -37,7 +37,7 @@ identifiers:
     value: "10.5281/zenodo.24889722"
     description: "(General) DOI Identifier"
   - type: other
-    value: "research-2026-12-04-nsa-advisory"
+    value: "research-2026-12-03-nsa-advisory"
     description: "Product SKU Identifier"
   - type: other
     value: "1AA2ACEF-0FBE-4F15-9A1D-F09906E8FFF3"

@@ -117,7 +117,7 @@ Title: 2026-12-03 NSA Post-Quantum Advisory - Interpreted
 Creators: (Holloway) Chew, Kean Ho
 Packaged-By: (Holloway) Chew, Kean Ho
 Contact: hello@chewkeanho.com
-SKU: chewkeanho-research-2026-12-04-nsa-advisory
+SKU: chewkeanho-research-2026-12-03-nsa-advisory
 UUID: 1AA2ACEF-0FBE-4F15-9A1D-F09906E8FFF3
 DOI: 10.5281/zenodo.24889722
 License: Creative Commons Attribution-NoDerivatives 4.0 International License (https://creativecommons.org/licenses/by-nd/4.0)
