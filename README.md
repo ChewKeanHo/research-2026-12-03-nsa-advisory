@@ -7,7 +7,7 @@ technology companies jointly signalled that widely deployed cryptography may
 no longer be safe. This report interprets the advisory in plain language,
 separates confirmed facts from expert inference, and provides tested,
 step-by-step instructions for migrating OpenSSL, Let's Encrypt, Cloudflare,
-OpenSSH, and GnuPG to post-quantum cryptography on FreeBSD.
+Nginx, OpenSSH, and GnuPG to post-quantum cryptography on FreeBSD.
 
 Written for decision-makers to hand to their technical teams, this report is
 continuously updated as the situation develops. Please revert from
