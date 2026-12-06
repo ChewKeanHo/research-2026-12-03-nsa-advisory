@@ -119,11 +119,11 @@ Packaged-By: (Holloway) Chew, Kean Ho
 Contact: hello@chewkeanho.com
 SKU: chewkeanho-research-2026-12-04-nsa-advisory
 UUID: 1AA2ACEF-0FBE-4F15-9A1D-F09906E8FFF3
-DOI: [DOI_ID]
+DOI: 10.5281/zenodo.24889722
 License: Creative Commons Attribution-NoDerivatives 4.0 International License (https://creativecommons.org/licenses/by-nd/4.0)
 Repository Made On: 2026-12-06
 Repository Made From: Malaysia, South East Asia
-Procure: https://github.com/ChewKeanHo/research-2026-12-04-nsa-advisory
+Procure: https://doi.org/10.5281/zenodo.24889722
 ```
 
 
