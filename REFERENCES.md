@@ -152,3 +152,8 @@ Below are the references used in this project repository:
 28. OPENSSH; 2026; "OpenSSH 10.6p2 (2026-11-05)"; *Release Notes*; OpenSSH;
     World Wide Web; Viewed on: 2026-12-03; Available at:
     https://www.openssh.org/releasenotes.html
+29. OWASP; 2026; "Post-Quantum Cryptography Cheat Sheet"; *Cheat Sheets Series*;
+    Open Worldwide Application Security Project via OWASP Foundation Inc.;
+    Delaware, United States of America; Brussels, Belgium; Viewed on:
+    2026-12-07; Available at:
+    https://cheatsheetseries.owasp.org/cheatsheets/Post_Quantum_Cryptography_Cheat_Sheet.html#post-quantum-cryptography-cheat-sheet
