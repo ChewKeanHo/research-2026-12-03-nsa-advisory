@@ -2,16 +2,20 @@
 
 [![banner](/.internals/trademarks/banner_1200x100.svg)](#)
 
-On 3 December 2026 GMT+0800, the United States government and nine major
+On 3 December 2026 (UTC+08:00), the United States government and nine major
 technology companies jointly signalled that widely deployed cryptography may
-no longer be safe. This report interprets the advisory in plain language,
-separates confirmed facts from expert inference, and provides tested,
-step-by-step instructions for migrating OpenSSL, Let's Encrypt, Cloudflare,
-Nginx, OpenSSH, and GnuPG to post-quantum cryptography on FreeBSD.
+no longer be safe. On 30 December 2026 (UTC-05:00), the United States
+government, specifically the National Security Agency (NSA), further
+clarified that a list of commonly used cryptographic algorithms has been
+compromised due to cryptanalysis enabled by a new mathematical discovery. This
+report interprets the advisory in plain language, separates confirmed facts
+from expert inference, and provides tested, step-by-step instructions for
+migrating OpenSSL, Let's Encrypt, Cloudflare, Nginx, OpenSSH, and GnuPG to
+post-quantum cryptography on FreeBSD.
 
 Written for decision-makers to hand to their technical teams, this report is
-continuously updated as the situation develops. Please revert from
-time-to-time and obtain the latest available version.
+continuously updated as the situation develops. Please check back periodically
+to obtain the latest version at: https://doi.org/10.5281/zenodo.24889722.
 
 
 
